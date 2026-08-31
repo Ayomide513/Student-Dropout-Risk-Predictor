@@ -8,7 +8,7 @@ Schools often identify at-risk students too late after several terms of declinin
 
 ## Dataset
 
-This project uses the [UCI Student Performance dataset](https://archive.ics.uci.edu/dataset/320/student+performance) (Cortez, 2008), specifically `student-por.csv` — 649 students from two Portuguese secondary schools, 33 attributes, no missing values.
+This project uses the [UCI Student Performance dataset](https://archive.ics.uci.edu/dataset/320/student+performance) (Cortez, 2008), specifically `student-por.csv` 649 students from two Portuguese secondary schools, 33 attributes, no missing values.
 
 **Note on `student-mat.csv`:** The UCI repository also includes a mathematics-course version of this dataset (`student-mat.csv`). It was deliberately excluded from this project, since a portion of students appear in both files, and merging them risks duplicate records that could bias training and inflate evaluation metrics.
 
